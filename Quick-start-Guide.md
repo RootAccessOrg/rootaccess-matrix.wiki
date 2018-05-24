@@ -5,7 +5,9 @@
 ![different server](https://i.imgur.com/9rvGJDq.png)
 4. Cast your eyes to the bottom of the next screen. Click on the "Custom server" radio button:
 ![click custom server](https://i.imgur.com/GOELwVT.png)
+
 ...which should expose some new fields:
+
 ![homeserver fields](https://i.imgur.com/p5QzSm4.png)
 5. Change the "Home server URL" to `https://roota.cc`:
 ![home server url](https://i.imgur.com/4bcj8lW.png)
