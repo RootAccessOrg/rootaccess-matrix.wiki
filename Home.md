@@ -12,9 +12,7 @@ Before joining, please read a little about what Matrix is [here](https://matrix.
 
 # What Rooms Are Available?
 
- - The "main" room is [#ra:roota.cc](https://matrix.to/#/#ra:roota.cc). Unregistered users, and anonymous users, are not allowed to view or participate in the room. However, if you have registered with a homeserver, you may join this room without needing to be invited.
- - The "main" room offshoot where Voice-over-IP is officially allowed is [#ra-voip:roota.cc](https://matrix.to/#/#ra-voip:roota.cc). If you have registered with a homeserver, you may join this room without needing to be invited.
- - The invite-only Personally Identifiable Information room (where we post pictures of ourselves, names, addresses, email addresses, phone numbers, employer information, resumes, or anything we might want to share with our more trusted community regulars, while excluding uninvited guests, data harvesting spam-bots, and strangers) is available at [#pii:roota.cc](https://matrix.to/#/#pii:roota.cc) by invite only. For an invite, ask a moderator or admin in #ra for an invite. Topics in this room tend to be considerably further off-topic from the typical Root Access fare due to their sensitive nature.
+See [[Rooms|Rooms]].
 
 # What Homeservers do RA regulars host?
 
