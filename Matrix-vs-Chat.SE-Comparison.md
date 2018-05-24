@@ -24,5 +24,7 @@
 | Comparison to Discord/Slack/Gitter (Overall) | Mostly similar but lacking in *some* features / ease of setup; decentralization makes it less likely to be censored later | Pretty dissimilar in most ways. Lacks a lot of features but also has unique features they don't, like stars |
 | Risks | OSS might become unmaintained and lead to bitrot | Mods might gallery / delete our room |
 | Deletion | <ul><li>Anyone can delete their own messages any time</li><li>Mods/admins can delete anyone's messages any time</li></ul> | <ul><li>Users can delete their own messages within 2 minutes</li><li>Mods can delete anyone's messages any time</li></ul> | 
-| Msg Editing | None | <ul><li>Users can edit their own messages within 2 minutes</li><li>Mods can edit anyone's messages any time</li></ul> |
+| Msg Editing | [None; proposed](https://github.com/matrix-org/matrix-doc/issues/682) | <ul><li>Users can edit their own messages within 2 minutes</li><li>Mods can edit anyone's messages any time</li></ul> |
+| Permissions Flexibility | Custom permission groups with granular capabilities | Room Owners and Moderators - capabilities and roles are fixed |
+| Limitations | Protocol doesn't scale well to huge rooms / highly federated rooms; high memory usage in Synapse reference impl. | Flag system. Getting desired changes implemented is extremely hard to impossible. |
 
