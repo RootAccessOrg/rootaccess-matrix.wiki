@@ -12,7 +12,7 @@
 | Private messaging | Supported | Unsupported |
 | Stars | No | Yes |
 | Direct msg reply | Kind-of | Yes |
-| Image embedding | Ought to work but having issues | Basic oneboxing where possible + enhanced oneboxing for trusted sites |
+| Image embedding | Works if you change the url_preview setting accordingly and install `python-lxml` | Basic oneboxing where possible + enhanced oneboxing for trusted sites |
 | Image uploading | Supported | Supported |
 | Voice chats | Yes | No |
 | Invite-only rooms | Yes | No/Hackish (not really what it's designed for) |
