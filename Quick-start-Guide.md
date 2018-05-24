@@ -15,4 +15,6 @@
 9. If you did enter an email/phone number, you should click this link again to get the red "Click here" link back: [here](https://riot.im/app/#/room/#ra:roota.cc).
 10. Finally, click the "Click here" red link that appears. You should now be in the room, `#ra:roota.cc`.
 
+You can, at your option, login with your username, password, and the homeserver you chose (in this guide, `https://roota.cc`) using the Riot.IM desktop or smartphone apps. You can even register using the apps if you'd rather not register via the web interface. The steps are similar but the UI may look different.
+
 **Maintenance note:** If `roota.cc` ever goes offline or changes domain name, we should update this wiki to point to a well-supported homeserver in our federation. I don't recommend matrix.org currently because of performance problems.
