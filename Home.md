@@ -16,6 +16,10 @@ Before joining, please read a little about what Matrix is [here](https://matrix.
  - The "main" room offshoot where Voice-over-IP is officially allowed is [#ra-voip:roota.cc](https://matrix.to/#/#ra-voip:roota.cc). If you have registered with a homeserver, you may join this room without needing to be invited.
  - The invite-only Personally Identifiable Information room (where we post pictures of ourselves, names, addresses, email addresses, phone numbers, employer information, resumes, or anything we might want to share with our more trusted community regulars, while excluding uninvited guests, data harvesting spam-bots, and strangers) is available at [#pii:roota.cc](https://matrix.to/#/#pii:roota.cc) by invite only. For an invite, ask a moderator or admin in #ra for an invite. Topics in this room tend to be considerably further off-topic from the typical Root Access fare due to their sensitive nature.
 
+# What Homeservers do RA regulars host?
+
+See [[Homeservers|Homeservers]].
+
 # How Do I Join?
 
  1. Pick a client. Most of us use [Riot.IM](https://riot.im), either via a web browser, the desktop native client, or the Android or iOS app (or a combination of these). You can also use an IRC gateway, or several other cool client options.
