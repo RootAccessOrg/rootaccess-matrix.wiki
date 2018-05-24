@@ -10,9 +10,9 @@
 | Hosting model | Decentralized | Centralized |
 | E2E encryption | Supported (optional) | Unsupported (except via OTR over the top, but nobody's attempted that AFAIK) |
 | Private messaging | Supported | Unsupported |
-| Stars | No | Yes |
+| Stars | No, but pinning messages is in the works | Yes |
 | Direct msg reply | Kind-of | Yes |
-| Image embedding | Works if you change the url_preview setting accordingly and install `python-lxml` | Basic oneboxing where possible + enhanced oneboxing for trusted sites |
+| Image embedding | Works if you change the url_preview setting accordingly and install `python-lxml` - it's specific to the homeserver you're connected to | Basic oneboxing where possible + enhanced oneboxing for trusted sites |
 | Image uploading | Supported | Supported |
 | Voice chats | Yes | No |
 | Invite-only rooms | Yes | No/Hackish (not really what it's designed for) |
